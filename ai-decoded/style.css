@@ -1,0 +1,34 @@
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"Courier Prime";src:url(fonts/courier-prime-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Stencil;src:url(fonts/big-shoulders-stencil-display-latin-900-normal.woff2) format("woff2");font-display:swap}
+
+:root{--desk:#24211e;--manila:#d9b97c;--paper:#f7f5ef;--ink:#1d1b19;--muted:#5d574f;--red:#c4231c;--hl:#ffe14d}
+*{box-sizing:border-box}
+html{background:var(--desk);color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0;padding:clamp(16px,4vw,48px) 16px 64px}
+a{color:var(--red);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+
+.folder{max-width:860px;margin:0 auto;background:var(--manila);border-radius:6px;padding:18px clamp(12px,3vw,28px) clamp(20px,4vw,36px);position:relative}
+.tab{position:absolute;top:-22px;left:28px;background:var(--manila);border-radius:6px 6px 0 0;padding:4px 16px;font:400 13px "Courier Prime",monospace;letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin:0 0 16px;font:400 14px "Courier Prime",monospace}
+nav .brand{display:flex;align-items:center;gap:10px;margin-right:auto;color:var(--ink);text-decoration:none;font:900 18px Archivo,sans-serif;letter-spacing:.02em}
+nav .brand img{width:36px;height:36px;border-radius:50%}
+nav a[aria-current=page]{color:var(--ink);text-decoration-thickness:2px}
+
+.sheet{background:var(--paper);border-radius:3px;box-shadow:0 1px 0 rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.18);padding:clamp(22px,5vw,52px)}
+h1{font:900 clamp(32px,6vw,52px)/1.02 Archivo,sans-serif;margin:0 0 14px;letter-spacing:-.01em}
+h2{font:900 22px/1.2 Archivo,sans-serif;margin:34px 0 8px}
+.kicker{font:400 13px "Courier Prime",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.stamp{display:inline-block;font:900 20px Stencil,Archivo,sans-serif;letter-spacing:.08em;color:var(--red);border:3px solid var(--red);padding:2px 12px;transform:rotate(-3deg);margin:4px 0 18px}
+mark{background:linear-gradient(transparent 38%,var(--hl) 38%,var(--hl) 88%,transparent 88%);color:inherit;padding:0 2px}
+p,li{max-width:68ch}
+ul{padding-left:20px}
+li{margin:4px 0}
+.lede{font-size:19px}
+.cta{display:inline-block;margin-top:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:4px}
+.cta:hover{background:#a51d17}
+footer{max-width:860px;margin:18px auto 0;color:#cbbfa9;font:400 13px "Courier Prime",monospace;display:flex;flex-wrap:wrap;gap:8px 18px}
+footer a{color:#f0dcae}
